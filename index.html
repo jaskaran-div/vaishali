@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoga with Vaishali</title>
+<meta name="description" content="Yoga classes with Vaishali Tyagi: class timings, yoga and diet tips, and booking on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#ffffff;
+--ink:#14241a;
+--soft:#5b6b60;
+--g:#2f5d3a;--gd:#1f4229;--lime:#d8f36a;--limeS:#eef8c2;
+--card:#f5f7f2;
+--line:#e3e9df}
+*{box-sizing:border-box;min-width:0}
+img{max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--g);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.4vw,54px)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.hl{color:var(--g)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.ph{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:0 8px;font-size:14px;opacity:.8}
+.note{font-size:13px;color:var(--soft)}
+.tag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;margin-bottom:14px}
+.tag::before{content:"✦";color:var(--g)}
+.pill{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:4px 4px 4px 20px;border-radius:999px;border:2px solid var(--gd);background:#fff;color:var(--gd);font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.pill i{width:40px;height:40px;border-radius:50%;background:var(--gd);color:#fff;display:grid;place-items:center;font-style:normal;font-size:18px}
+.pill.lime{background:var(--lime);border-color:var(--lime);color:var(--gd)}
+.pill.lime i{background:#fff;color:var(--gd)}
+.pill:focus-visible,input:focus-visible,select:focus-visible,.chip:focus-visible,nav a:focus-visible,.nav-btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+
+/* top frame */
+.top{background:var(--g);padding:20px 0 0}
+.frame{background:var(--gd);border-radius:24px 24px 0 0;padding:0 14px 0;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;padding:0 20px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+.logo span{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--gd);display:grid;place-items:center}
+.logo svg{width:20px;height:20px}
+nav{display:flex;gap:2px}
+nav a{text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;color:#e6efe3}
+nav a:hover{color:#fff;background:#ffffff14}
+.menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:20px;cursor:pointer}
+.menu-btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:820px){
+ .bar{flex-wrap:wrap;position:relative}
+ nav{display:none;order:3;width:100%;flex-direction:column;gap:2px;padding:4px 0 14px}
+ nav.open{display:flex}
+ nav a{font-size:16px;padding:12px 10px}
+ .menu-btn{display:grid;place-items:center}
+}
+@media(max-width:560px){
+ .wrap{padding:0 10px}
+ .frame{padding:0 8px;border-radius:20px 20px 0 0}
+ .bar{padding:0 8px;min-height:68px}
+ .logo{font-size:17px}
+ .bar .pill.lime{display:none}
+ .sheet{width:calc(100% - 20px)!important}
+ form{padding:16px}
+ .book .side{display:none}
+}
+
+.hero{position:relative;border-radius:22px;overflow:hidden;background:#2f5d3a;min-height:520px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;align-items:end;padding:40px}
+.big{position:absolute;left:0;right:0;top:34px;text-align:center;font-weight:800;font-size:clamp(64px,13vw,160px);letter-spacing:-.03em;line-height:1;color:#d8f36a;opacity:.16;pointer-events:none;z-index:1;white-space:nowrap}
+.hero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14301ce6 0%,#1f4229b3 45%,#1f422933 100%)}
+.hero>*:not(img){z-index:1}
+@media(max-width:820px){.hero::after{background:linear-gradient(180deg,#1f422966 0%,#14301cee 70%)}}
+.hero .copy{position:relative;color:#fff}
+.hero .copy .hl{color:var(--lime)}
+.hero .copy p{font-size:17px;color:#e6efe3}
+.float{position:relative;background:#ffffffcc;backdrop-filter:blur(8px);border-radius:18px;padding:14px;color:#14241a;box-shadow:0 10px 30px #1f422920}
+.float .pic{aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:#e2d6c3}
+.float .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.float h3{margin:0;font-size:20px}
+.float small{color:#5b6b60}
+.float a{width:40px;height:40px;border-radius:50%;background:var(--gd);color:#fff;display:grid;place-items:center;text-decoration:none;flex:none}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding:28px 22px;min-height:0;padding-top:150px}.float{max-width:360px}}
+
+.marquee{overflow:hidden;padding:22px 0;color:#fff}
+.track{display:flex;gap:44px;width:max-content;animation:run 30s linear infinite}
+.track span{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.04em;font-size:16px;white-space:nowrap}
+.track span::before{content:"✦";color:var(--lime);font-size:20px}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+
+/* body sheet */
+.sheet{background:var(--bg);border-radius:0 0 24px 24px;margin:0 auto 20px;width:calc(100% - 40px);max-width:1140px}
+section{padding:72px 34px}
+@media(max-width:600px){section{padding:56px 18px}}
+.center{text-align:center}.center p{margin-left:auto;margin-right:auto}
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px;display:flex;flex-direction:column}
+.plan .img{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#e5d8c2}
+
+.plan .body{padding:14px 8px 4px;display:flex;flex-direction:column;flex:1}
+.plan h3{margin-bottom:4px}
+.plan .when{font-size:14px;color:var(--soft);margin-bottom:12px}
+.inc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;flex:1}
+.inc b{font-size:13px;display:block;margin-bottom:8px}
+.inc ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px}
+.inc li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--g);margin-right:9px}
+.plan .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.plan .foot .pill{min-height:40px;font-size:13px;padding-left:14px}
+.plan .foot .pill i{width:32px;height:32px;font-size:15px}
+.plan.mid{background:var(--g);border-color:var(--g);color:#fff}
+.plan.mid .when{color:#d6e4d3}
+.plan.mid .inc{background:#ffffff14;border-color:#ffffff26;color:#fff}
+.plan.mid .inc li::before{background:var(--lime)}
+@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto}}
+
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:24px}
+.days div{border-radius:10px;padding:10px 2px;text-align:center;font-size:13px;font-weight:700;background:var(--card);border:1px solid var(--line)}
+.days div.on{background:var(--lime);border-color:var(--lime);color:var(--gd)}
+
+.tipshead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.navs{display:flex;gap:8px}
+.nav-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.nav-btn.dark{background:var(--gd);border-color:var(--gd);color:#fff}
+.tips{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 2px 8px;scrollbar-width:none}
+.tips::-webkit-scrollbar{display:none}
+.tip{flex:0 0 min(78%,270px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px}
+.tip .img{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#e5d8c2}
+.tip .t{padding:12px 6px 6px}
+.tip .k{font-size:12px;font-weight:700;color:var(--g);margin-bottom:4px}
+.tip h3{font-size:16px;margin-bottom:6px}
+.tip p{font-size:14px;color:var(--soft);margin:0}
+.tip.on{background:var(--g);border-color:var(--g);color:#fff}
+.tip.on p{color:#d6e4d3}.tip.on .k{color:var(--lime)}
+
+.book{background:var(--g);border-radius:24px;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:44px;align-items:start}
+.book .tag{border-color:#ffffff40;color:#fff}.book .tag::before{color:var(--lime)}
+.book p{color:#d6e4d3}
+form{background:#fff;color:#14241a;border-radius:20px;padding:22px;display:grid;gap:14px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select{font:16px Manrope,sans-serif;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid #dfe6da;background:#fff;color:#14241a;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #1f4229;background:#fff;color:#1f4229;font:700 14px Manrope,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:#1f4229;color:#fff}
+.preview{background:#eef8c2;color:#1f4229;border-radius:12px;padding:12px 14px;font-size:14px;white-space:pre-wrap}
+.msg{font-size:14px;font-weight:700;min-height:1.4em;margin:0;color:#1f4229}
+.wa i{background:#25a35a}
+@media(max-width:820px){.book{grid-template-columns:minmax(0,1fr);padding:26px 18px}}
+
+footer{color:#d6e4d3;font-size:14px;padding:6px 20px 28px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.ph-img{width:100%;height:100%;object-fit:cover;display:block}
+.book .side{border-radius:18px;overflow:hidden;aspect-ratio:16/10;margin-top:18px}
+.sample{font-size:13px;color:#d6e4d3;text-align:center;padding:10px 16px 0}
+</style>
+</head>
+<body>
+
+<div class="sample">Sample homepage for Vaishali Tyagi. Anything marked “to be added” is a placeholder for her real details.</div>
+
+<div class="top">
+  <div class="wrap">
+    <div class="frame">
+      <div class="bar">
+        <a class="logo" href="#top"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.6" fill="currentColor"/><path d="M12 9v5m0 0-4 6m4-6 4 6M5 10c2.5 1.2 4.6 1.6 7 1.6s4.5-.4 7-1.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>Yoga with Vaishali</a>
+        <nav aria-label="Main" id="mainNav">
+          <a href="#classes">Classes</a>
+          <a href="#timings">Timings</a>
+          <a href="#tips">Tips</a>
+          <a href="#book">Book</a>
+        </nav>
+        <a class="pill lime" href="#book" style="min-height:44px">Book a class<i>→</i></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+
+      <div class="hero" id="top">
+        <div class="big" aria-hidden="true">YOGA</div>
+        <img class="bg" src="https://images.pexels.com/photos/5928334/pexels-photo-5928334.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Woman doing yoga on a beach at sunrise" fetchpriority="high">
+        <div class="copy">
+          <h1>Yoga classes with <span class="hl">Vaishali</span> Tyagi</h1>
+          <p>See the class timings, pick up simple yoga and diet tips, and book your class on WhatsApp.</p>
+          <a class="pill lime" href="#classes">See classes<i>→</i></a>
+        </div>
+        <div class="float">
+          <div class="pic"><img class="ph-img" src="https://images.pexels.com/photos/3822454/pexels-photo-3822454.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Woman sitting cross-legged with hands joined" loading="lazy"></div>
+          <div class="row">
+            <div><h3>Book on WhatsApp</h3><small>Message Vaishali in one tap</small></div>
+            <a href="#book" aria-label="Go to WhatsApp booking">↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+    </div>
+  </div>
+</div>
+
+<main class="sheet">
+  <section id="classes">
+    <div class="center">
+      <div class="tag">Classes</div>
+      <h2>Classes &amp; <span class="hl">Timings</span></h2>
+      <p>Choose the batch that fits your day and book it on WhatsApp.</p>
+    </div>
+    <div class="plans" id="plans"></div>
+    <div id="timings">
+      <div class="days" id="days" aria-label="Days with classes"></div>
+      <p class="note" style="margin-top:12px">Sample batches and days. Vaishali’s real class names, days and timings go here.</p>
+    </div>
+  </section>
+
+  <section id="tips" style="padding-top:20px">
+    <div class="tipshead">
+      <div><div class="tag">Tips</div><h2>Yoga &amp; <span class="hl">Diet</span> Tips</h2></div>
+      <div class="navs"><button class="nav-btn" id="prev" aria-label="Previous tips">←</button><button class="nav-btn dark" id="next" aria-label="Next tips">→</button></div>
+    </div>
+    <div class="tips" id="tipList"></div>
+    <p class="note">Sample tips. Vaishali’s own tips replace these.</p>
+  </section>
+
+  <section id="book-wrap" style="padding-top:20px">
+    <div class="book" id="book">
+      <div>
+        <div class="tag">Booking</div>
+        <h2>Book a class on <span style="color:var(--lime)">WhatsApp</span></h2>
+        <p>Pick a batch, add your name, and the button opens WhatsApp with your message ready to send to Vaishali.</p>
+        <p>WhatsApp number: <span class="ph">to be added</span></p>
+        <div class="side"><img class="ph-img" src="https://images.pexels.com/photos/4971852/pexels-photo-4971852.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman doing yoga by a lake" loading="lazy"></div>
+      </div>
+      <form id="bookForm" novalidate>
+        <label for="name">Your name<input id="name" name="name" autocomplete="given-name" placeholder="Your name"></label>
+        <div>
+          <div style="font-weight:700;font-size:14px;margin-bottom:6px" id="batchLbl">Batch</div>
+          <div class="chips" id="chips" role="group" aria-labelledby="batchLbl"></div>
+        </div>
+        <label for="kind">I am
+          <select id="kind" name="kind"><option>New to yoga</option><option>Already practising</option></select>
+        </label>
+        <div class="preview" id="preview" aria-live="polite"></div>
+        <button class="pill wa" type="submit" style="justify-self:start">Send on WhatsApp<i>→</i></button>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Yoga with Vaishali · Photos from Pexels (free stock, for this demo only)</span>
+    <span>Sample design by <a href="https://jaskaran-dev.vercel.app/">Jaskaran Singh</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const WA = ''; // Vaishali's WhatsApp number, with country code, goes here
+  const batches = [
+    {name:'Morning batch', days:[0,1,2,3,4], points:['Gentle warm-up and breathing','Asanas for strength and flexibility','Short relaxation to finish'], img:'https://images.pexels.com/photos/10042874/pexels-photo-10042874.jpeg?auto=compress&cs=tinysrgb&w=800',alt:'Woman stretching on a balcony in the morning'},
+    {name:'Evening batch', days:[0,1,2,3,4], points:['Stretching after a long day','Balance and posture work','Breathing to unwind'], img:'https://images.pexels.com/photos/3984359/pexels-photo-3984359.jpeg?auto=compress&cs=tinysrgb&w=800',alt:'Yoga teacher with a class in a bright studio'},
+    {name:'Weekend batch', days:[5,6], points:['Longer, slower practice','Time for questions','Good for beginners'], img:'https://images.pexels.com/photos/8436610/pexels-photo-8436610.jpeg?auto=compress&cs=tinysrgb&w=800',alt:'People doing yoga together in a class'}
+  ];
+  const days = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const tips = [
+    ['Yoga tip','Start with your breath','A few slow breaths before class help your body settle.'],
+    ['Diet tip','Drink water through the day','Keep a bottle nearby and sip regularly.'],
+    ['Yoga tip','Practise on a light stomach','Keep heavy meals away from your practice time.'],
+    ['Diet tip','Add seasonal fruit and vegetables','Fresh, local food keeps meals simple and varied.'],
+    ['Yoga tip','Go at your own pace','Stop if something hurts and ask for an easier version of the pose.'],
+    ['Diet tip','Eat slowly','Sit down for meals and notice when you feel satisfied.'],
+    ['Yoga tip','Little and often','A short practice most days does more than one long session a week.'],
+    ['Diet tip','Keep a steady routine','Regular meal and sleep times support your practice.']
+  ];
+  const tipImg = ['https://images.pexels.com/photos/7592997/pexels-photo-7592997.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/6793896/pexels-photo-6793896.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/6193559/pexels-photo-6193559.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/1652312/pexels-photo-1652312.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/4534645/pexels-photo-4534645.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/6823328/pexels-photo-6823328.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/374126/pexels-photo-374126.jpeg?auto=compress&cs=tinysrgb&w=600', 'https://images.pexels.com/photos/12174224/pexels-photo-12174224.jpeg?auto=compress&cs=tinysrgb&w=600'];
+  const words = ['Yoga classes','Class timings','Yoga tips','Diet tips','Book on WhatsApp'];
+  const $ = id => document.getElementById(id);
+
+  $('track').innerHTML = [...words, ...words, ...words, ...words].map(w => `<span>${w.toUpperCase()}</span>`).join('');
+  $('plans').innerHTML = batches.map((b, i) => `
+    <div class="plan${i === 1 ? ' mid' : ''}">
+      <div class="img"><img class="ph-img" src="${b.img}" alt="${b.alt}" loading="lazy"></div>
+      <div class="body">
+        <h3>${b.name}</h3>
+        <div class="when">${b.days.length === 2 ? 'Saturday and Sunday' : 'Monday to Friday'}</div>
+        <div class="inc"><b>What happens in class</b><ul>${b.points.map(p => `<li>${p}</li>`).join('')}</ul></div>
+        <div class="foot"><span>Time: <span class="ph">to be added</span></span><a class="pill${i === 1 ? ' lime' : ''}" href="#book" data-pick="${b.name}">Book<i>→</i></a></div>
+      </div>
+    </div>`).join('');
+  const on = new Set(batches.flatMap(b => b.days));
+  $('days').innerHTML = days.map((d, i) => `<div class="${on.has(i) ? 'on' : ''}">${d}</div>`).join('');
+  $('tipList').innerHTML = tips.map(([k, h, p], i) => `
+    <article class="tip${i === 1 ? ' on' : ''}">
+      <div class="img"><img class="ph-img" src="${tipImg[i]}" alt="${h}" loading="lazy"></div>
+      <div class="t"><div class="k">${k}</div><h3>${h}</h3><p>${p}</p></div>
+    </article>`).join('');
+  const list = $('tipList');
+  const step = d => list.scrollBy({left: d * (list.firstElementChild.offsetWidth + 16), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  $('prev').addEventListener('click', () => step(-1));
+  $('next').addEventListener('click', () => step(1));
+  list.tabIndex = 0;
+  list.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  let batch = batches[0].name;
+  const chips = $('chips');
+  const drawChips = () => { chips.innerHTML = batches.map(b => `<button type="button" class="chip" aria-pressed="${b.name === batch}" data-b="${b.name}">${b.name}</button>`).join(''); };
+  const text = () => { const n = $('name').value.trim(); return `Hi Vaishali, ${n ? 'I am ' + n + '. ' : ''}I would like to book the ${batch.toLowerCase()}. I am ${$('kind').value.toLowerCase()}.`; };
+  const draw = () => { $('preview').textContent = 'Message: ' + text(); };
+  chips.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; batch = b.dataset.b; drawChips(); draw(); });
+  $('plans').addEventListener('click', e => { const a = e.target.closest('[data-pick]'); if (!a) return; batch = a.dataset.pick; drawChips(); draw(); });
+  $('name').addEventListener('input', draw);
+  $('kind').addEventListener('change', draw);
+  $('bookForm').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!WA) { $('msg').textContent = 'In the live site, this opens WhatsApp with the message above. Vaishali’s number will be added here.'; return; }
+    location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text());
+  });
+  drawChips(); draw();
+  const nav = $('mainNav'), mb = $('menuBtn');
+  const setMenu = o => { nav.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); mb.textContent = o ? '✕' : '☰'; };
+  mb.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); mb.focus(); } });
+}
+</script>
+</body>
+</html>
